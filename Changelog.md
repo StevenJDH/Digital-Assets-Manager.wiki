@@ -1,3 +1,3 @@
-1.0-aplha:
+1.0-alpha:
 
 * In early stages of development.
