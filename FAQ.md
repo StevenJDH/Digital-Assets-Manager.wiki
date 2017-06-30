@@ -4,4 +4,4 @@
 
 **Q: What programming language does this use?**
 
-**A:** The program was built using Visual Basic .Net in Visual Studio 2015 using the 4.0 .Net Framework, but it works on various IDE versions and frameworks.
+**A:** The program is built using Visual Basic .Net in Visual Studio 2017 using the .Net Framework 4.7, but it works on various IDE versions and frameworks as long as you don't need High DPI support.
